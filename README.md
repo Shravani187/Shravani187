@@ -80,9 +80,26 @@ I'm a B.E. student in **Artificial Intelligence and Data Science** at Smt. Indir
 
 ---
 
+## UI/UX Design
+
+I also design mobile apps, websites and SaaS dashboards in **Figma**: wireframes, high-fidelity UI, variables-based design systems and clickable prototypes.
+
+| Case study | What it covers |
+|---|---|
+| [Dispatchr](https://github.com/Shravani187/dispatchr-ui-ux-case-study) | Field-service scheduling SaaS dashboard + technician mobile app |
+| [Lumen Skin](https://github.com/Shravani187/lumen-ui-ux-case-study) | Skincare product page, skin quiz, cart and one-page checkout |
+
+Both are personal, AI-assisted concept projects with simulated research (no client work). Full visual case studies are on [Behance](https://www.behance.net/shravanikadam16).
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
 ## Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/kadam-shravani](https://www.linkedin.com/in/kadam-shravani)
 - **GitHub:** [github.com/Shravani187](https://github.com/Shravani187)
+- **Behance:** [behance.net/shravanikadam16](https://www.behance.net/shravanikadam16)
+- **Contra:** [contra.com/shravani_kadam_mbvlhi2l](https://contra.com/shravani_kadam_mbvlhi2l)
 
-I'm open to internships, entry-level roles and freelance projects in data science, machine learning, AI, development and data analytics.
+I'm open to internships, entry-level roles and freelance projects in data science, machine learning, AI, development, data analytics and UI/UX design.
