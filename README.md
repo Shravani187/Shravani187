@@ -88,8 +88,9 @@ I also design mobile apps, websites and SaaS dashboards in **Figma**: wireframes
 |---|---|
 | [Dispatchr](https://github.com/Shravani187/dispatchr-ui-ux-case-study) | Field-service scheduling SaaS dashboard + technician mobile app |
 | [Lumen Skin](https://github.com/Shravani187/lumen-ui-ux-case-study) | Skincare product page, skin quiz, cart and one-page checkout |
+| [MedMinder](https://github.com/Shravani187/medminder-ui-ux-case-study) | Medication reminder mobile app with refill warnings and consent-based family alerts |
 
-Both are personal, AI-assisted concept projects with simulated research (no client work). Full visual case studies are on [Behance](https://www.behance.net/shravanikadam16).
+All are personal, AI-assisted concept projects with simulated research (no client work). Portfolio: [shravani187.github.io](https://shravani187.github.io) · case studies on [Behance](https://www.behance.net/shravanikadam16).
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
